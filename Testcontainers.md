@@ -176,3 +176,5 @@ internal class TeamRepositoryTest @Autowired constructor(
 ```
 
 - `@AutoConfigureTestDatabase(replace = AutoConfigureTestDatabase.Replace.NONE)`: H2 데이터베이스 대신 Testcontainer를 적용하도록 변경
+
+참고로, 테스트를 실행 시 반드시 로컬에 Docker engine이 실행중이어야 한다.
