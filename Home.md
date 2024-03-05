@@ -1,3 +1,4 @@
 - [API 응답 스펙](https://github.com/alanhakhyeonsong/kotlin-springboot-guide/wiki/API-%EC%9D%91%EB%8B%B5-%EC%8A%A4%ED%8E%99)
 - [Kotlin with JPA](https://github.com/alanhakhyeonsong/kotlin-springboot-guide/wiki/Kotlin-with-JPA)
 - [Testcontainers](https://github.com/alanhakhyeonsong/kotlin-springboot-guide/wiki/Testcontainers)
+- [Open API 3](https://github.com/alanhakhyeonsong/kotlin-spring-boot-guide/wiki/Open-API-3)
