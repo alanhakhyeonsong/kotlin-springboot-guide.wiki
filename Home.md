@@ -1,3 +1,3 @@
 - [API 응답 스펙]()
-- [Kotlin with JPA]()
+- [Kotlin with JPA](https://github.com/alanhakhyeonsong/kotlin-springboot-guide/wiki/Kotlin-with-JPA)
 - [Testcontainers](https://github.com/alanhakhyeonsong/kotlin-springboot-guide/wiki/Testcontainers)
