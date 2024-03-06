@@ -39,3 +39,38 @@ yaml 형식은 아래에서 참고한다.
 
 실 적용 코드는 아래 링크에서 확인해보자.
 https://github.com/alanhakhyeonsong/kotlin-springboot-guide/tree/main/src/main/resources/static
+
+만약, Swagger Docs 페이지의 title, description 등의 info 정보를 바꾸고 싶다면 아래와 같이 Configuration을 걸어준다.
+
+```kotlin
+package me.ramos.guide.config
+
+import io.swagger.v3.oas.models.Components
+import io.swagger.v3.oas.models.OpenAPI
+import io.swagger.v3.oas.models.info.Info
+import org.springframework.context.annotation.Bean
+import org.springframework.context.annotation.Configuration
+
+@Configuration
+class OpenApiConfig {
+
+    @Bean
+    fun openApi(): OpenAPI {
+        return OpenAPI()
+            .components(Components())
+            .info(apiInfo())
+    }
+
+    private fun apiInfo(): Info {
+        return Info()
+            .title("Guide for Spring Boot with Kotlin API Docs")
+            .description("Ramos의 Open API 3 Test")
+            .version("v1.0.0")
+    }
+}
+```
+
+![image](https://github.com/alanhakhyeonsong/kotlin-springboot-guide/assets/60968342/cc126f84-fc81-4540-88f7-8f6ccf7f3e34)
+
+API Docs 적용 예시는 다음과 같다.
+![image](https://github.com/alanhakhyeonsong/kotlin-springboot-guide/assets/60968342/a2a47997-a846-4290-903b-5e6a87b4d1fc)
