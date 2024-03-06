@@ -38,3 +38,4 @@ yaml 형식은 아래에서 참고한다.
 - [OpenAPI 란? (feat. Swagger)](https://gruuuuu.github.io/programming/openapi/)
 
 실 적용 코드는 아래 링크에서 확인해보자.
+https://github.com/alanhakhyeonsong/kotlin-springboot-guide/tree/main/src/main/resources/static
