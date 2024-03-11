@@ -134,6 +134,8 @@ class Player(
   - `null` 불가능 필드인 경우 primitive 타입이 사용되므로 `0L`로 초깃값을 두자.
     - 해당 Wrapper 클래스가 `Number`의 하위 타입인 경우 해당 값이 0인 경우에만 새로운 엔티티로 판단한다.
 
+Spring Data JPA에서 새로운 엔티티를 판단하는 근거는 아래와 같다.
+
 ```java
 @Transactional
 @Override
